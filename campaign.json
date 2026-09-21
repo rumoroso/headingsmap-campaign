@@ -1,0 +1,72 @@
+{
+  "campaigns": [
+    {
+      "id": "surea11y-core",
+      "target": "panelFooter",
+      "startDate": "2026-09-19",
+      "endDate": "2026-11-19",
+      "dismissible": true,
+      "dismissMode": "cooldown",
+      "cooldownDays": 20,
+      "content": {
+        "tag": "span",
+        "class": "row",
+        "children": [
+          {
+            "tag": "span",
+            "class": "tag",
+            "children": [
+              {"tag": "span", "class": "tile", "ariaHidden": true, "text": "✓"},
+              {
+                "tag": "span",
+                "class": "word",
+                "children": [
+                  {"tag": "span", "class": "before", "text": "sure"},
+                  {"tag": "span", "class": "after", "text": "a11y"},
+                  {"tag": "span", "class": "text", "text": " core"}
+                ]
+              }
+            ]
+          },
+          {"tag": "span", "class": "text", "text": {"en": "Beyond headings ·", "es": "Más que encabezados ·"}},
+          {"tag": "a", "class": "link", "text": {"en": "explore", "es": "explorar"}, "href": "https://surea11y.dev/from/headingsmap/", "ariaLabel": {"en": "Explore surea11y core", "es": "Descubre surea11y core, más allá del análisis de encabezados"}}
+        ]
+      },
+      "css": ".row { display: inline-flex; align-items: center; } .tag { display: inline-flex; align-items: stretch; height: 20px; margin-right: 6px; border-radius: 3px; overflow: hidden; line-height: 1; vertical-align: middle; } .tile { display: inline-flex; align-items: center; justify-content: center; width: 20px; font-size: 11px; color: #FFF; background-color: #0B6E4C; } :host([data-theme=\"dark\"]) .tile { color: #04150E; background-color: #3BC98F; } .word { display: inline-flex; align-items: center; padding: 0 6px; font-size: 13px; border: 1px solid #B9BFB8; border-left: none; border-radius: 0 3px 3px 0; color: #4E5651; } :host([data-theme=\"dark\"]) .word { border-color: #3A4441; color: #F7F8F6; } .after { font-weight: 700; color: #0B6E4C; } :host([data-theme=\"dark\"]) .after { color: #3BC98F; } .text { color: #5F6660; margin-left: 6px; } :host([data-theme=\"dark\"]) .text { color: #9BA69F; } .link { font-weight: 700; color: #0B6E4C; text-decoration: underline; margin-left: 4px; } .link:hover, .link:focus-visible { color: color-mix(in srgb, #0B6E4C 86%, #000); } :host([data-theme=\"dark\"]) .link { color: #3BC98F; } :host([data-theme=\"dark\"]) .link:hover, :host([data-theme=\"dark\"]) .link:focus-visible { color: color-mix(in srgb, #3BC98F 86%, #fff); }"
+    },
+    {
+      "id": "surea11y-core-contribute",
+      "target": "contributeDialog",
+      "startDate": "2026-09-19",
+      "endDate": "2026-11-19",
+      "dismissible": true,
+      "dismissMode": "cooldown",
+      "cooldownDays": 20,
+      "content": {
+        "tag": "span",
+        "class": "row",
+        "children": [
+          {
+            "tag": "span",
+            "class": "tag",
+            "children": [
+              {"tag": "span", "class": "tile", "ariaHidden": true, "text": "✓"},
+              {
+                "tag": "span",
+                "class": "word",
+                "children": [
+                  {"tag": "span", "class": "before", "text": "sure"},
+                  {"tag": "span", "class": "after", "text": "a11y"},
+                  {"tag": "span", "class": "text", "text": " core"}
+                ]
+              }
+            ]
+          },
+          {"tag": "span", "class": "text", "text": {"en": "Beyond headings ·", "es": "Más que encabezados ·"}},
+          {"tag": "a", "class": "link", "text": {"en": "explore", "es": "explorar"}, "href": "https://surea11y.dev/from/headingsmap/", "ariaLabel": {"en": "Explore surea11y core", "es": "Descubre surea11y core, más allá del análisis de encabezados"}}
+        ]
+      },
+      "css": ".row { display: inline-flex; align-items: center; } .tag { display: inline-flex; align-items: stretch; height: 20px; margin-right: 6px; border-radius: 3px; overflow: hidden; line-height: 1; vertical-align: middle; } .tile { display: inline-flex; align-items: center; justify-content: center; width: 20px; font-size: 11px; color: #FFF; background-color: #0B6E4C; } :host([data-theme=\"dark\"]) .tile { color: #04150E; background-color: #3BC98F; } .word { display: inline-flex; align-items: center; padding: 0 6px; font-size: 13px; border: 1px solid #B9BFB8; border-left: none; border-radius: 0 3px 3px 0; color: #4E5651; } :host([data-theme=\"dark\"]) .word { border-color: #3A4441; color: #F7F8F6; } .after { font-weight: 700; color: #0B6E4C; } :host([data-theme=\"dark\"]) .after { color: #3BC98F; } .text { color: #5F6660; margin-left: 6px; } :host([data-theme=\"dark\"]) .text { color: #9BA69F; } .link { font-weight: 700; color: #0B6E4C; text-decoration: underline; margin-left: 4px; } .link:hover, .link:focus-visible { color: color-mix(in srgb, #0B6E4C 86%, #000); } :host([data-theme=\"dark\"]) .link { color: #3BC98F; } :host([data-theme=\"dark\"]) .link:hover, :host([data-theme=\"dark\"]) .link:focus-visible { color: color-mix(in srgb, #3BC98F 86%, #fff); }"
+    }
+  ]
+}
