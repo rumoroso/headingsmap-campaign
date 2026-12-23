@@ -1,10 +1,10 @@
 {
   "campaigns": [
     {
-      "id": "surea11y-core",
+      "id": "surea11y-core-beyond-headings",
       "target": "panelFooter",
-      "startDate": "2026-09-19",
-      "endDate": "2026-11-19",
+      "startDate": "2026-12-23",
+      "endDate": "2027-03-01",
       "dismissible": true,
       "dismissMode": "cooldown",
       "cooldownDays": 20,
@@ -28,17 +28,16 @@
               }
             ]
           },
-          {"tag": "span", "class": "text", "text": {"en": "Beyond headings ·", "es": "Más que encabezados ·"}},
-          {"tag": "a", "class": "link", "text": {"en": "explore", "es": "explorar"}, "href": "https://surea11y.dev/from/headingsmap/", "ariaLabel": {"en": "Explore surea11y core", "es": "Descubre surea11y core, más allá del análisis de encabezados"}}
+          {"tag": "a", "class": "link", "text": {"en": "And the rest of the page?", "es": "¿Y el resto de la página?", "fr": "Et le reste de la page ?", "pl": "A co z resztą strony?", "sk": "A čo zvyšok stránky?", "ja": "見出し以外は大丈夫ですか？"}, "href": "https://surea11y.dev/from/headingsmap/"}
         ]
       },
-      "css": ".row { display: inline-flex; align-items: center; text-wrap: nowrap; } .tag { display: inline-flex; align-items: stretch; height: 20px; margin-right: 6px; border-radius: 3px; overflow: hidden; line-height: 1; vertical-align: middle; } .tile { display: inline-flex; align-items: center; justify-content: center; width: 20px; font-size: 11px; color: #FFF; background-color: #0B6E4C; } :host([data-theme=\"dark\"]) .tile { color: #04150E; background-color: #3BC98F; } .word { display: inline-flex; align-items: center; padding: 0 6px; font-size: 13px; border: 1px solid #B9BFB8; border-left: none; border-radius: 0 3px 3px 0; color: #4E5651; } :host([data-theme=\"dark\"]) .word { border-color: #3A4441; color: #F7F8F6; } .after { font-weight: 700; color: #0B6E4C; } :host([data-theme=\"dark\"]) .after { color: #3BC98F; } .text { color: #5F6660; margin-left: 6px; } :host([data-theme=\"dark\"]) .text { color: #9BA69F; } .link { font-weight: 700; color: #0B6E4C; text-decoration: underline; margin-left: 4px; } .link:hover, .link:focus-visible { color: color-mix(in srgb, #0B6E4C 86%, #000); } :host([data-theme=\"dark\"]) .link { color: #3BC98F; } :host([data-theme=\"dark\"]) .link:hover, :host([data-theme=\"dark\"]) .link:focus-visible { color：color-mix(in srgb, #3BC98F 86%, #fff); }"
+      "css": ":host { min-width: 0; } .tag { display: inline-flex; align-items: stretch; height: 20px; border-radius: 3px; overflow: hidden; line-height: 1; vertical-align: middle; } .tile { display: inline-flex; align-items: center; justify-content: center; width: 20px; font-size: 11px; color: #FFF; background-color: #0B6E4C; } :host([data-theme=\"dark\"]) .tile { color: #04150E; background-color: #3BC98F; } .word { display: inline-flex; align-items: center; padding: 0 6px; font-size: 13px; border: 1px solid #B9BFB8; border-left: none; border-radius: 0 3px 3px 0; color: #4E5651; } :host([data-theme=\"dark\"]) .word { border-color: #3A4441; color: #F7F8F6; } .after { font-weight: 700; color: #0B6E4C; } :host([data-theme=\"dark\"]) .after { color: #3BC98F; } .word .text { margin-left: 4px; } .tag { flex: none; } .link { font-weight: 700; color: #0B6E4C; text-decoration: underline; } .link:hover, .link:focus-visible { color: color-mix(in srgb, #0B6E4C 86%, #000); } :host([data-theme=\"dark\"]) .link { color: #3BC98F; } :host([data-theme=\"dark\"]) .link:hover, :host([data-theme=\"dark\"]) .link:focus-visible { color: color-mix(in srgb, #3BC98F 86%, #fff); } .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 8px; line-height: 1.4; }"
     },
     {
-      "id": "surea11y-core-contribute",
+      "id": "surea11y-core-beyond-headings-contribute",
       "target": "contributeDialog",
-      "startDate": "2026-09-19",
-      "endDate": "2026-11-19",
+      "startDate": "2026-12-23",
+      "endDate": "2027-03-01",
       "dismissible": true,
       "dismissMode": "cooldown",
       "cooldownDays": 20,
@@ -62,11 +61,10 @@
               }
             ]
           },
-          {"tag": "span", "class": "text", "text": {"en": "Beyond headings ·", "es": "Más que encabezados ·"}},
-          {"tag": "a", "class": "link", "text": {"en": "explore", "es": "explorar"}, "href": "https://surea11y.dev/from/headingsmap/", "ariaLabel": {"en": "Explore surea11y core", "es": "Descubre surea11y core, más allá del análisis de encabezados"}}
+          {"tag": "a", "class": "link", "text": {"en": "And the rest of the page?", "es": "¿Y el resto de la página?", "fr": "Et le reste de la page ?", "pl": "A co z resztą strony?", "sk": "A čo zvyšok stránky?", "ja": "見出し以外は大丈夫ですか？"}, "href": "https://surea11y.dev/from/headingsmap/"}
         ]
       },
-      "css": ".row { display: inline-flex; align-items: center; } .tag { display: inline-flex; align-items: stretch; height: 20px; margin-right: 6px; border-radius: 3px; overflow: hidden; line-height: 1; vertical-align: middle; } .tile { display: inline-flex; align-items: center; justify-content: center; width: 20px; font-size: 11px; color: #FFF; background-color: #0B6E4C; } :host([data-theme=\"dark\"]) .tile { color: #04150E; background-color: #3BC98F; } .word { display: inline-flex; align-items: center; padding: 0 6px; font-size: 13px; border: 1px solid #B9BFB8; border-left: none; border-radius: 0 3px 3px 0; color: #4E5651; } :host([data-theme=\"dark\"]) .word { border-color: #3A4441; color: #F7F8F6; } .after { font-weight: 700; color: #0B6E4C; } :host([data-theme=\"dark\"]) .after { color: #3BC98F; } .text { color: #5F6660; margin-left: 6px; } :host([data-theme=\"dark\"]) .text { color: #9BA69F; } .link { font-weight: 700; color: #0B6E4C; text-decoration: underline; margin-left: 4px; } .link:hover, .link:focus-visible { color: color-mix(in srgb, #0B6E4C 86%, #000); } :host([data-theme=\"dark\"]) .link { color: #3BC98F; } :host([data-theme=\"dark\"]) .link:hover, :host([data-theme=\"dark\"]) .link:focus-visible { color: color-mix(in srgb, #3BC98F 86%, #fff); }"
+      "css": ":host { min-width: 0; } .tag { display: inline-flex; align-items: stretch; height: 20px; border-radius: 3px; overflow: hidden; line-height: 1; vertical-align: middle; } .tile { display: inline-flex; align-items: center; justify-content: center; width: 20px; font-size: 11px; color: #FFF; background-color: #0B6E4C; } :host([data-theme=\"dark\"]) .tile { color: #04150E; background-color: #3BC98F; } .word { display: inline-flex; align-items: center; padding: 0 6px; font-size: 13px; border: 1px solid #B9BFB8; border-left: none; border-radius: 0 3px 3px 0; color: #4E5651; } :host([data-theme=\"dark\"]) .word { border-color: #3A4441; color: #F7F8F6; } .after { font-weight: 700; color: #0B6E4C; } :host([data-theme=\"dark\"]) .after { color: #3BC98F; } .word .text { margin-left: 4px; } .tag { flex: none; } .link { font-weight: 700; color: #0B6E4C; text-decoration: underline; } .link:hover, .link:focus-visible { color: color-mix(in srgb, #0B6E4C 86%, #000); } :host([data-theme=\"dark\"]) .link { color: #3BC98F; } :host([data-theme=\"dark\"]) .link:hover, :host([data-theme=\"dark\"]) .link:focus-visible { color: color-mix(in srgb, #3BC98F 86%, #fff); } .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 8px; line-height: 1.4; }"
     }
   ]
 }
